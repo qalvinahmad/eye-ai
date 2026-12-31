@@ -30,3 +30,5 @@ Python, ONNX Runtime.
 ## Source
 
 The code is in a private repository.
+
+[Watch the demo video](assets/demo.mp4)
