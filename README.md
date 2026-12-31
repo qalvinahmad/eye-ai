@@ -27,8 +27,15 @@ Footage: Intel sample-videos, CC BY 4.0, with faces blurred and overlays added. 
 
 Python, ONNX Runtime.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
 
 [Watch the demo video](assets/demo.mp4)
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
